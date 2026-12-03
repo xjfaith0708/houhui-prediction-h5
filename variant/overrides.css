@@ -688,8 +688,8 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .unified-top-tabs button { transition: background-color 220ms ease, color 220ms ease; }
-  .chart-series { animation: prediction-line-growth 650ms cubic-bezier(.24, .7, .3, 1) both; }
-  .chart-marker-layer { animation: prediction-markers-in 180ms ease-out 470ms both; }
+  .chart-series { animation: prediction-line-growth 1100ms cubic-bezier(.42, 0, .28, 1) both; }
+  .chart-marker-layer { animation: prediction-markers-in 200ms ease-out 1050ms both; }
 }
 @keyframes prediction-line-growth {
   from { clip-path: inset(-8px 100% -8px -8px); }
